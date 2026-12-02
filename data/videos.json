@@ -4,10 +4,10 @@
       "id": "taichung-aquarium",
       "title": "直擊台中海洋館！海底隧道這幕讓雙寶完全不想走",
       "description": "10 歲承翰當小導覽員帶 1 歲妹妹佳蓁探險海洋館！哥哥解說鯊魚知識、妹妹在觸摸池驚喜摸海星。完整記錄：海洋館必玩區域、親子廁所位置、避開人潮時段、雙寶不同年齡玩法、周邊美食推薦。",
-      "thumbnail": "https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg",
-      "youtubeId": "VIDEO_ID",
+      "thumbnail": "https://img.youtube.com/vi/d_Mci9eLJ7o/maxresdefault.jpg",
+      "youtubeId": "d_Mci9eLJ7o",
       "duration": "19:00",
-      "publishedAt": "2025-01-15",
+      "publishedAt": "2026-11-14",
       "views": 84,
       "series": "weekend-trips",
       "location": {
@@ -15,29 +15,71 @@
         "address": "台中市西屯區館前路99號",
         "lat": 24.1855,
         "lng": 120.6153,
-        "tags": ["親子友善", "室內", "雨天推薦", "海底隧道", "觸摸池", "適合 1-12 歲"]
+        "tags": [
+          "親子友善",
+          "室內",
+          "雨天推薦",
+          "海底隧道",
+          "觸摸池",
+          "適合 1-12 歲"
+        ]
       },
       "chapters": [
-        { "time": "0:00", "title": "精彩預告：雙寶海底隧道合影" },
-        { "time": "0:30", "title": "片頭＋今日裝備：大背小、推車雙備" },
-        { "time": "1:15", "title": "海洋館外觀＋票務資訊(雙寶優惠)" },
-        { "time": "3:20", "title": "哥哥帶妹妹：海底隧道 270° 視野" },
-        { "time": "7:45", "title": "妹妹首次體驗：觸摸池摸海星" },
-        { "time": "11:30", "title": "餐廳＋親子廁所實測(含嬰兒台)" },
-        { "time": "15:20", "title": "周邊散步：高美濕地日落雙寶剪影" },
-        { "time": "17:50", "title": "總結＋下集預告：露營教學" }
+        {
+          "time": "0:00",
+          "title": "精彩預告：雙寶海底隧道合影"
+        },
+        {
+          "time": "0:30",
+          "title": "片頭＋今日裝備：大背小、推車雙備"
+        },
+        {
+          "time": "1:15",
+          "title": "海洋館外觀＋票務資訊(雙寶優惠)"
+        },
+        {
+          "time": "3:20",
+          "title": "哥哥帶妹妹：海底隧道 270° 視野"
+        },
+        {
+          "time": "7:45",
+          "title": "妹妹首次體驗：觸摸池摸海星"
+        },
+        {
+          "time": "11:30",
+          "title": "餐廳＋親子廁所實測(含嬰兒台)"
+        },
+        {
+          "time": "15:20",
+          "title": "周邊散步：高美濕地日落雙寶剪影"
+        },
+        {
+          "time": "17:50",
+          "title": "總結＋下集預告：露營教學"
+        }
       ],
-      "gear": ["baby-carrier", "compact-stroller", "waterproof-shoes", "sun-hat", "kids-backpack"],
-      "highlights": ["海底隧道 270° 視野", "觸摸池可摸海星", "旁邊就是高美濕地", "10 歲哥哥當導覽超有模有樣"]
+      "gear": [
+        "baby-carrier",
+        "compact-stroller",
+        "waterproof-shoes",
+        "sun-hat",
+        "kids-backpack"
+      ],
+      "highlights": [
+        "海底隧道 270° 視野",
+        "觸摸池可摸海星",
+        "旁邊就是高美濕地",
+        "10 歲哥哥當導覽超有模有樣"
+      ]
     },
     {
       "id": "taichung-camping",
-      "title": "雙寶首次露營！10 歲哥哥教 1 歲妹妹架帳棚",
+      "title": "媽媽懷裡、柳丁桌、冰冰的洗手台｜跟著寶寶逛台中露營區 ♥",
       "description": "台中市區難得的平地露營區，柳丁林蔭下全家首次露營。10 歲承翰擔任小教官教妹妹佳蓁打地釘、整理睡袋。分享：怎麼預約、廁所淋浴間實測、附近買菜地點、雙寶睡眠安撫技巧(大床小床分離法)。",
-      "thumbnail": "https://img.youtube.com/vi/VIDEO_ID2/maxresdefault.jpg",
-      "youtubeId": "VIDEO_ID2",
+      "thumbnail": "https://img.youtube.com/vi/liell9w5WTQ/maxresdefault.jpg",
+      "youtubeId": "liell9w5WTQ",
       "duration": "11:11",
-      "publishedAt": "2025-01-20",
+      "publishedAt": "2026-11-29",
       "views": 15,
       "series": "camping-diary",
       "location": {
@@ -45,27 +87,64 @@
         "address": "台中市○○區○○路",
         "lat": 24.1477,
         "lng": 120.6736,
-        "tags": ["露營", "平地", "柳丁林", "適合新手", "雙寶友善", "親子廁所"]
+        "tags": [
+          "露營",
+          "平地",
+          "柳丁林",
+          "適合新手",
+          "雙寶友善",
+          "親子廁所"
+        ]
       },
       "chapters": [
-        { "time": "0:00", "title": "出發前準備：雙寶裝備清單大公開" },
-        { "time": "1:40", "title": "抵達＋選位置技巧：離廁所近、有樹蔭" },
-        { "time": "4:20", "title": "哥哥教妹妹架帳棚：打地釘、拉拉繩" },
-        { "time": "7:10", "title": "晚餐＋星空：哥哥負責燒烤、妹妹負責吃" },
-        { "time": "9:30", "title": "睡眠安撫大作戰：大床小床分離法" },
-        { "time": "10:15", "title": "隔天清晨＋收營：哥哥帶頭整理" }
+        {
+          "time": "0:00",
+          "title": "出發前準備：雙寶裝備清單大公開"
+        },
+        {
+          "time": "1:40",
+          "title": "抵達＋選位置技巧：離廁所近、有樹蔭"
+        },
+        {
+          "time": "4:20",
+          "title": "哥哥教妹妹架帳棚：打地釘、拉拉繩"
+        },
+        {
+          "time": "7:10",
+          "title": "晚餐＋星空：哥哥負責燒烤、妹妹負責吃"
+        },
+        {
+          "time": "9:30",
+          "title": "睡眠安撫大作戰：大床小床分離法"
+        },
+        {
+          "time": "10:15",
+          "title": "隔天清晨＋收營：哥哥帶頭整理"
+        }
       ],
-      "gear": ["family-tent", "sleeping-pad", "portable-power", "baby-monitor", "kids-sleeping-bag", "kids-headlamp"],
-      "highlights": ["柳丁花期超美", "洗手台水超冰", "適合第一次露營家庭", "10 歲哥哥秒變小教官"]
+      "gear": [
+        "family-tent",
+        "sleeping-pad",
+        "portable-power",
+        "baby-monitor",
+        "kids-sleeping-bag",
+        "kids-headlamp"
+      ],
+      "highlights": [
+        "柳丁花期超美",
+        "洗手台水超冰",
+        "適合第一次露營家庭",
+        "10 歲哥哥秒變小教官"
+      ]
     },
     {
       "id": "taitung-trip",
-      "title": "台東 3 天 2 夜｜10 歲挑戰騎單車、1 歲推車漫步慢活行程",
+      "title": "2025-06-19 台東旅遊｜雙寶慢活行程",
       "description": "台東 3 天 2 夜不趕行程：三仙台、台東森林公園、鐵花村、米粿早餐。10 歲承翰騎單車環森林公園、1 歲佳蓁推車漫步海邊。完整住宿、租車、餐廳、避雷懶人包。雙寶不同年齡玩法全攻略。",
-      "thumbnail": "https://img.youtube.com/vi/VIDEO_ID3/maxresdefault.jpg",
-      "youtubeId": "VIDEO_ID3",
+      "thumbnail": "https://img.youtube.com/vi/AW1ytOHZTDQ/maxresdefault.jpg",
+      "youtubeId": "AW1ytOHZTDQ",
       "duration": "14:22",
-      "publishedAt": "2025-01-10",
+      "publishedAt": "2026-11-14",
       "views": 9,
       "series": "weekend-trips",
       "location": {
@@ -73,17 +152,50 @@
         "address": "台東市",
         "lat": 22.7583,
         "lng": 121.1444,
-        "tags": ["慢活", "租車", "海景", "原住民文化", "親子騎車", "推車友善"]
+        "tags": [
+          "慢活",
+          "租車",
+          "海景",
+          "原住民文化",
+          "親子騎車",
+          "推車友善"
+        ]
       },
       "chapters": [
-        { "time": "0:00", "title": "Day 1：三仙台拱橋日出＋雙寶海邊踩浪" },
-        { "time": "3:20", "title": "Day 2：森林公園哥哥騎車 20km、妹妹推車漫步" },
-        { "time": "7:45", "title": "Day 2 下午：知本溫泉雙寶泡腳" },
-        { "time": "10:30", "title": "Day 3：鐵花村週末市集＋米粿早餐" },
-        { "time": "13:00", "title": "總結：雙寶台東最愛 TOP 3" }
+        {
+          "time": "0:00",
+          "title": "Day 1：三仙台拱橋日出＋雙寶海邊踩浪"
+        },
+        {
+          "time": "3:20",
+          "title": "Day 2：森林公園哥哥騎車 20km、妹妹推車漫步"
+        },
+        {
+          "time": "7:45",
+          "title": "Day 2 下午：知本溫泉雙寶泡腳"
+        },
+        {
+          "time": "10:30",
+          "title": "Day 3：鐵花村週末市集＋米粿早餐"
+        },
+        {
+          "time": "13:00",
+          "title": "總結：雙寶台東最愛 TOP 3"
+        }
       ],
-      "gear": ["car-seat", "bike-trailer", "sun-hat", "kids-bike", "compact-stroller"],
-      "highlights": ["三仙台拱橋日出", "森林公園租親子車", "鐵花村週末市集", "哥哥騎車 20km 不喊累"]
+      "gear": [
+        "car-seat",
+        "bike-trailer",
+        "sun-hat",
+        "kids-bike",
+        "compact-stroller"
+      ],
+      "highlights": [
+        "三仙台拱橋日出",
+        "森林公園租親子車",
+        "鐵花村週末市集",
+        "哥哥騎車 20km 不喊累"
+      ]
     },
     {
       "id": "hiking-100",
@@ -100,19 +212,59 @@
         "address": "南投縣仁愛鄉",
         "lat": 24.0722,
         "lng": 121.2345,
-        "tags": ["百岳", "高山", "3594m", "適合 10 歲+", "嬰兒背背包", "雙寶登頂"]
+        "tags": [
+          "百岳",
+          "高山",
+          "3594m",
+          "適合 10 歲+",
+          "嬰兒背背包",
+          "雙寶登頂"
+        ]
       },
       "chapters": [
-        { "time": "0:00", "title": "精彩預告：3594m 雙寶合影" },
-        { "time": "1:00", "title": "裝備檢查：大童登山鞋、嬰兒背帶、防寒、急救" },
-        { "time": "3:30", "title": "登山口出發：哥哥領軍、妹妹睡覺" },
-        { "time": "8:00", "title": "中途休息：補充電解質、檢查妹妹體溫" },
-        { "time": "14:20", "title": "登頂 3594m！哥哥感動落淚、妹妹醒來拍手" },
-        { "time": "18:00", "title": "下山技巧：保護膝蓋、背帶調整" },
-        { "time": "21:00", "title": "總結：10 歲上百岳的建議" }
+        {
+          "time": "0:00",
+          "title": "精彩預告：3594m 雙寶合影"
+        },
+        {
+          "time": "1:00",
+          "title": "裝備檢查：大童登山鞋、嬰兒背帶、防寒、急救"
+        },
+        {
+          "time": "3:30",
+          "title": "登山口出發：哥哥領軍、妹妹睡覺"
+        },
+        {
+          "time": "8:00",
+          "title": "中途休息：補充電解質、檢查妹妹體溫"
+        },
+        {
+          "time": "14:20",
+          "title": "登頂 3594m！哥哥感動落淚、妹妹醒來拍手"
+        },
+        {
+          "time": "18:00",
+          "title": "下山技巧：保護膝蓋、背帶調整"
+        },
+        {
+          "time": "21:00",
+          "title": "總結：10 歲上百岳的建議"
+        }
       ],
-      "gear": ["kids-hiking-boots", "baby-carrier", "kids-backpack", "trekking-poles", "insulated-jacket", "headlamp"],
-      "highlights": ["10 歲生日挑戰百岳", "1 歲妹妹全程背背包", "哥哥登頂感動落淚", "爸媽輪流背妹妹 12hrs"]
+      "gear": [
+        "kids-hiking-boots",
+        "baby-carrier",
+        "kids-backpack",
+        "trekking-poles",
+        "insulated-jacket",
+        "headlamp"
+      ],
+      "highlights": [
+        "10 歲生日挑戰百岳",
+        "1 歲妹妹全程背背包",
+        "哥哥登頂感動落淚",
+        "爸媽輪流背妹妹 12hrs"
+      ]
     }
   ]
 }
