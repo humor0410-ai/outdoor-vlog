@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="forestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2D4A3A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3D5A40;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Mountain shape -->
+  <path d="M32 4 L10 20 v24 l22 16 22-16 V20 Z" fill="none" stroke="url(#forestGrad)" stroke-width="4"/>
+  <!-- Sun/center circle -->
+  <circle cx="32" cy="32" r="10" fill="url(#forestGrad)"/>
+  <!-- Small tree icons on sides -->
+  <g fill="#8FBC8F">
+    <path d="M8 42 l4-12 h4 l4 12 h-12z M10 38 h8" stroke="#8FBC8F" stroke-width="1.5"/>
+    <path d="M52 42 l-4-12 h-4 l-4 12 h12z M44 38 h8" stroke="#8FBC8F" stroke-width="1.5"/>
+  </g>
+</svg>

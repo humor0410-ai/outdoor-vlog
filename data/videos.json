@@ -1,0 +1,86 @@
+{
+  "videos": [
+    {
+      "id": "taichung-aquarium",
+      "title": "直擊台中海洋館！海底隧道這幕讓小孩完全不想走",
+      "description": "承翰第一次看海底隧道，鯊魚游過腳邊那一刻的驚嘆臉，絕對要收藏！這支影片完整記錄：海洋館必玩區域、親子廁所位置、避開人潮時段、周邊美食推薦。",
+      "thumbnail": "https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg",
+      "youtubeId": "VIDEO_ID",
+      "duration": "19:00",
+      "publishedAt": "2025-01-15",
+      "views": 84,
+      "series": "weekend-trips",
+      "location": {
+        "name": "台中市海洋館",
+        "address": "台中市西屯區館前路99號",
+        "lat": 24.1855,
+        "lng": 120.6153,
+        "tags": ["親子友善", "室內", "雨天推薦", "海底隧道"]
+      },
+      "chapters": [
+        { "time": "0:00", "title": "精彩預告：鯊魚穿梭腳邊" },
+        { "time": "0:30", "title": "片頭＋今日裝備" },
+        { "time": "1:15", "title": "海洋館外觀＋票務資訊" },
+        { "time": "3:20", "title": "必玩區域：海底隧道" },
+        { "time": "7:45", "title": "親子區：觸摸池體驗" },
+        { "time": "11:30", "title": "餐廳＋親子廁所實測" },
+        { "time": "15:20", "title": "周邊散步：高美濕地日落" },
+        { "time": "17:50", "title": "總結＋下集預告" }
+      ],
+      "gear": ["baby-carrier", "compact-stroller", "waterproof-shoes"],
+      "highlights": ["海底隧道 270° 視野", "觸摸池可摸海星", "旁邊就是高美濕地"]
+    },
+    {
+      "id": "taichung-camping",
+      "title": "媽媽懷裡、柳丁桌、冰冰的洗手台｜跟著寶寶逛台中露營區",
+      "description": "台中市區難得的平地露營區，柳丁林蔭下架帳棚超療癒。分享：怎麼預約、廁所淋浴間實測、附近買菜地點、寶寶睡眠安撫技巧。",
+      "thumbnail": "https://img.youtube.com/vi/VIDEO_ID2/maxresdefault.jpg",
+      "youtubeId": "VIDEO_ID2",
+      "duration": "11:11",
+      "publishedAt": "2025-01-20",
+      "views": 15,
+      "series": "camping-diary",
+      "location": {
+        "name": "台中市某露營區",
+        "address": "台中市○○區○○路",
+        "lat": 24.1477,
+        "lng": 120.6736,
+        "tags": ["露營", "平地", "柳丁林", "適合新手"]
+      },
+      "chapters": [
+        { "time": "0:00", "title": "出發前準備＋裝備檢查" },
+        { "time": "1:40", "title": "抵達＋選位置技巧" },
+        { "time": "4:20", "title": "架帳棚實錄（含寶寶協助）" },
+        { "time": "7:10", "title": "晚餐＋星空" },
+        { "time": "9:30", "title": "隔天清晨＋收營" }
+      ],
+      "gear": ["family-tent", "sleeping-pad", "portable-power", "baby-monitor"],
+      "highlights": ["柳丁花期超美", "洗手台水超冰", "適合第一次露營家庭"]
+    },
+    {
+      "id": "taitung-trip",
+      "title": "2025-06-19 台東旅遊｜1 歲寶寶也能玩的慢活行程",
+      "description": "台東 3 天 2 夜不趕行程：三仙台、台東森林公園、鐵花村、米粿早餐。完整住宿、租車、餐廳、避雷懶人包。",
+      "thumbnail": "https://img.youtube.com/vi/VIDEO_ID3/maxresdefault.jpg",
+      "youtubeId": "VIDEO_ID3",
+      "duration": "3:34",
+      "publishedAt": "2025-01-10",
+      "views": 9,
+      "series": "weekend-trips",
+      "location": {
+        "name": "台東縣",
+        "address": "台東市",
+        "lat": 22.7583,
+        "lng": 121.1444,
+        "tags": ["慢活", "租車", "海景", "原住民文化"]
+      },
+      "chapters": [
+        { "time": "0:00", "title": "Day 1：三仙台＋海邊散步" },
+        { "time": "1:20", "title": "Day 2：森林公園騎單車" },
+        { "time": "2:40", "title": "Day 3：鐵花村聽音樂" }
+      ],
+      "gear": ["car-seat", "bike-trailer", "sun-hat"],
+      "highlights": ["三仙台拱橋日出", "森林公園租親子車", "鐵花村週末市集"]
+    }
+  ]
+}

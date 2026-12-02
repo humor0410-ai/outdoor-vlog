@@ -1,0 +1,42 @@
+{
+  "name": "OutDoor 承翰爸",
+  "short_name": "OutDoor",
+  "description": "寶寶帶路，玩透台灣 - 親子露營、週末去哪玩、裝備實測避雷",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F3",
+  "theme_color": "#3D5A40",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "lifestyle", "family"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "最新影片",
+      "short_name": "最新",
+      "description": "查看最新發布的影片",
+      "url": "/index.html#latest",
+      "icons": [{ "src": "assets/images/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "裝備清單",
+      "short_name": "裝備",
+      "description": "瀏覽所有實測裝備",
+      "url": "/gear.html",
+      "icons": [{ "src": "assets/images/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

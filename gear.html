@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OutDoor 承翰爸 - 裝備清單與實測評價">
+  <meta name="theme-color" content="#3D5A40">
+  <title>裝備清單 - OutDoor 承翰爸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+</head>
+<body class="page-gear">
+  <a href="#main" class="skip-link">跳到主要內容</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="OutDoor 承翰爸 首頁">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 4 L10 20 v24 l22 16 22-16 V20 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="32" cy="32" r="8" fill="currentColor"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-main">OutDoor</span>
+          <span class="logo-sub">承翰爸</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="主要選單">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="切換選單">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+        <ul id="nav-menu" class="nav-list">
+          <li><a href="index.html" class="nav-link">首頁</a></li>
+          <li><a href="series.html" class="nav-link">系列影片</a></li>
+          <li><a href="gear.html" class="nav-link active" aria-current="page">裝備清單</a></li>
+          <li><a href="index.html#newsletter" class="nav-link nav-cta">訂閱通訊</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-social">
+        <a href="https://youtube.com/channel/UCtkqZasrT9l5SLgvqBfIooQ" target="_blank" rel="noopener" aria-label="YouTube 頻道" class="social-link youtube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" class="social-link instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="1.5" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section class="section" aria-labelledby="gear-page-title" style="padding-top: var(--space-6);">
+      <div class="container">
+        <header class="section-header" style="margin-bottom: var(--space-6);">
+          <h1 id="gear-page-title" class="section-title" style="font-size: var(--fs-4xl);">裝備清單與實測</h1>
+          <p class="section-desc">真金白銀買過才敢說話 — 優缺點、CP值、適用年齡、二手轉手價全公開</p>
+        </header>
+
+        <!-- Filters -->
+        <div class="gear-filters" role="search" aria-label="裝備篩選">
+          <div class="filter-group">
+            <label for="category-filter" class="filter-label">分類</label>
+            <select id="category-filter" class="filter-select" aria-label="選擇裝備分類">
+              <option value="">全部分類</option>
+              <option value="庇護所">庇護所</option>
+              <option value="背負裝備">背負裝備</option>
+              <option value="移動裝備">移動裝備</option>
+              <option value="睡眠系統">睡眠系統</option>
+              <option value="電力系統">電力系統</option>
+              <option value="交通安全">交通安全</option>
+              <option value="鞋履">鞋履</option>
+              <option value="育兒科技">育兒科技</option>
+              <option value="防曬配件">防曬配件</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="sort-filter" class="filter-label">排序</label>
+            <select id="sort-filter" class="filter-select" aria-label="選擇排序方式">
+              <option value="rating">評分最高</option>
+              <option value="price-asc">價格低到高</option>
+              <option value="price-desc">價格高到低</option>
+              <option value="name">名稱 A-Z</option>
+            </select>
+          </div>
+          <div class="filter-group" style="margin-left: auto;">
+            <button id="reset-filters" class="filter-btn" type="button">重設篩選</button>
+          </div>
+        </div>
+
+        <!-- Gear Grid -->
+        <div class="gear-grid" id="gear-grid" role="list" aria-label="裝備列表">
+          <!-- Rendered by JS -->
+          <div class="skeleton skeleton-gear-card" aria-hidden="true"></div>
+          <div class="skeleton skeleton-gear-card" aria-hidden="true"></div>
+          <div class="skeleton skeleton-gear-card" aria-hidden="true"></div>
+          <div class="skeleton skeleton-gear-card" aria-hidden="true"></div>
+        </div>
+
+        <!-- Gear Detail (for hash routing) -->
+        <div id="gear-detail" role="region" aria-label="裝備詳情" style="display: none;"></div>
+      </div>
+    </section>
+
+    <!-- Category Summary -->
+    <section class="section" style="background: var(--color-paper-alt);">
+      <div class="container">
+        <h2 class="section-title" style="text-align: center; margin-bottom: var(--space-8);">按分類瀏覽</h2>
+        <div class="series-grid" id="category-grid" role="list" aria-label="裝備分類">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo" aria-label="OutDoor 承翰爸 首頁">
+            <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 4 L10 20 v24 l22 16 22-16 V20 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+              <circle cx="32" cy="32" r="8" fill="currentColor"/>
+            </svg>
+            <div class="logo-text">
+              <span class="logo-main">OutDoor</span>
+              <span class="logo-sub">承翰爸</span>
+            </div>
+          </a>
+          <p class="footer-tagline">寶寶帶路，玩透台灣</p>
+        </div>
+        <nav class="footer-nav" aria-label="網站導覽">
+          <h3 class="footer-heading">快速連結</h3>
+          <ul class="footer-links">
+            <li><a href="series.html">系列影片</a></li>
+            <li><a href="gear.html">裝備清單</a></li>
+            <li><a href="index.html#newsletter">訂閱通訊</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="系列分類">
+          <h3 class="footer-heading">系列分類</h3>
+          <ul class="footer-links">
+            <li><a href="series.html#camping-diary">🏕️ 寶寶露營日記</a></li>
+            <li><a href="series.html#weekend-trips">🗺️ 週末帶娃去哪玩</a></li>
+            <li><a href="series.html#gear-review">🎒 裝備實測避雷</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h3 class="footer-heading">合作聯繫</h3>
+          <a href="mailto:outdoor.toa@gmail.com" class="footer-email">outdoor.toa@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">© 2025 OutDoor 承翰爸</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/map.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script>
+    // Gear page specific filter logic
+    document.addEventListener('DOMContentLoaded', () => {
+      const categoryFilter = document.getElementById('category-filter');
+      const sortFilter = document.getElementById('sort-filter');
+      const resetBtn = document.getElementById('reset-filters');
+      const gearGrid = document.getElementById('gear-grid');
+      const categoryGrid = document.getElementById('category-grid');
+
+      if (!gearGrid || !window.App?.gear) return;
+
+      let currentGear = [...window.App.gear];
+
+      function renderGearGrid(gearList) {
+        if (gearList.length === 0) {
+          gearGrid.innerHTML = `
+            <div class="empty-state" style="grid-column: 1 / -1;">
+              <div class="empty-state-icon">🔍</div>
+              <h2 class="empty-state-title">找不到符合條件的裝備</h2>
+              <p class="empty-state-desc">試著調整篩選條件或重設篩選</p>
+              <button class="btn btn-primary" id="reset-filters-inline">重設篩選</button>
+            </div>
+          `;
+          document.getElementById('reset-filters-inline')?.addEventListener('click', resetFilters);
+          return;
+        }
+        gearGrid.innerHTML = gearList.map(createGearCard).join('');
+      }
+
+      function createGearCard(gear) {
+        const stars = '★'.repeat(Math.floor(gear.rating)) + '☆'.repeat(5 - Math.floor(gear.rating));
+        return `
+          <article class="gear-card" role="listitem" data-gear-id="${gear.id}" data-category="${gear.category}" data-price="${gear.price}" data-rating="${gear.rating}" data-name="${gear.name}">
+            <div class="gear-thumb">
+              <img src="${gear.image}" alt="${gear.name}" loading="lazy" width="400" height="400">
+            </div>
+            <div class="gear-body">
+              <span class="gear-category">${gear.category}</span>
+              <h3 class="gear-name">${gear.name}</h3>
+              <div class="gear-rating">
+                <div class="stars" aria-label="${gear.rating} 顆星">${stars.split('').map(s => `<span>${s}</span>`).join('')}</div>
+                <span class="rating-value">${gear.rating}</span>
+                <span class="rating-count">(${gear.relatedVideos?.length || 0} 支影片使用)</span>
+              </div>
+              <div class="gear-price">${formatNumber(gear.price)} ${gear.currency}</div>
+              <a href="gear.html#${gear.id}" class="gear-link">查看詳情</a>
+            </div>
+          </article>
+        `;
+      }
+
+      function formatNumber(num) {
+        if (num >= 1000000) return (num / 1000000).toFixed(1) + 'M';
+        if (num >= 1000) return (num / 1000).toFixed(1) + 'K';
+        return num.toString();
+      }
+
+      function applyFilters() {
+        let filtered = [...currentGear];
+
+        // Category filter
+        const category = categoryFilter.value;
+        if (category) {
+          filtered = filtered.filter(g => g.category === category);
+        }
+
+        // Sort
+        const sort = sortFilter.value;
+        switch (sort) {
+          case 'rating':
+            filtered.sort((a, b) => b.rating - a.rating);
+            break;
+          case 'price-asc':
+            filtered.sort((a, b) => a.price - b.price);
+            break;
+          case 'price-desc':
+            filtered.sort((a, b) => b.price - a.price);
+            break;
+          case 'name':
+            filtered.sort((a, b) => a.name.localeCompare(b.name, 'zh-Hant'));
+            break;
+        }
+
+        renderGearGrid(filtered);
+      }
+
+      function resetFilters() {
+        categoryFilter.value = '';
+        sortFilter.value = 'rating';
+        applyFilters();
+      }
+
+      categoryFilter?.addEventListener('change', applyFilters);
+      sortFilter?.addEventListener('change', applyFilters);
+      resetBtn?.addEventListener('click', resetFilters);
+
+      // Initial render
+      applyFilters();
+
+      // Render category summary
+      if (categoryGrid) {
+        const categories = [...new Set(window.App.gear.map(g => g.category))];
+        const categoryIcons = {
+          '庇護所': '🏕️',
+          '背負裝備': '🎒',
+          '移動裝備': '🚗',
+          '睡眠系統': '🛌',
+          '電力系統': '🔋',
+          '交通安全': '🚸',
+          '鞋履': '👟',
+          '育兒科技': '📱',
+          '防曬配件': '☀️'
+        };
+
+        categoryGrid.innerHTML = categories.map(cat => {
+          const count = window.App.gear.filter(g => g.category === cat).length;
+          return `
+            <article class="series-card" role="listitem" style="cursor: pointer;">
+              <a href="#${cat}" class="series-link" data-category="${cat}"></a>
+              <div class="series-cover" style="background: linear-gradient(135deg, var(--color-sand) 0%, var(--color-sand-dark) 100%); display: flex; align-items: center; justify-content: center;">
+                <span style="font-size: 4rem;">${categoryIcons[cat] || '📦'}</span>
+              </div>
+              <div class="series-body">
+                <h3 class="series-title">${cat}</h3>
+                <p class="series-desc">${count} 項裝備實測</p>
+                <div class="series-meta">
+                  <span class="series-meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/></svg>
+                    ${count} 項目
+                  </span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        // Category click handler
+        categoryGrid.addEventListener('click', (e) => {
+          const link = e.target.closest('.series-link');
+          if (link) {
+            e.preventDefault();
+            const cat = link.dataset.category;
+            categoryFilter.value = cat;
+            applyFilters();
+            gearGrid.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
