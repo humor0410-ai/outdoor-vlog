@@ -2,8 +2,8 @@
   "series": [
     {
       "id": "camping-diary",
-      "title": "寶寶露營日記",
-      "description": "從選裝備、找露營地、架帳棚到煮餐、睡覺、收營，完整記錄一歲寶寶的露營成長。適合想帶娃露營但不敢開始的爸媽。",
+      "title": "雙寶露營日記",
+      "description": "10 歲哥哥承翰帶 1 歲妹妹佳蓁從零開始學露營！從選裝備、找露營地、架帳棚到煮餐、睡覺、收營，完整記錄跨齡 9 年雙寶的露營成長。適合想帶不同年齡孩子露營但不敢開始的爸媽。",
       "coverImage": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&auto=format&fit=crop",
       "color": "#8FBC8F",
       "icon": "🏕️",
@@ -14,8 +14,8 @@
     },
     {
       "id": "weekend-trips",
-      "title": "週末帶娃去哪玩",
-      "description": "台灣各縣市親子景點實測：博物館、海洋館、親子館、農場、步道。每支影片包含：門票、交通、餐廳、廁所、避雷、建議遊玩時間。",
+      "title": "週末雙寶去哪玩",
+      "description": "台灣各縣市親子景點實測：博物館、海洋館、親子館、農場、步道、百岳前哨戰。每支影片包含：10 歲大童挑戰版 / 1 歲幼兒推車版 雙版本玩法、門票、交通、餐廳、廁所、避雷、建議遊玩時間。",
       "coverImage": "https://images.unsplash.com/photo-1519996529931-28324d5a630e?w=800&auto=format&fit=crop",
       "color": "#5F9EA0",
       "icon": "🗺️",
@@ -26,8 +26,8 @@
     },
     {
       "id": "gear-review",
-      "title": "裝備實測｜避雷指南",
-      "description": "背帶、推車、帳棚、睡袋、便攜電源……真金白銀買過才敢說話。優缺點、CP值、適用年齡、二手轉手價全公開。",
+      "title": "雙寶裝備實測｜大小通用避雷",
+      "description": "背帶、推車、帳棚、睡袋、登山鞋、親子車…真金白銀買過才敢說話。標註：適合 10 歲大童 / 1 歲幼兒 / 雙寶共用。優缺點、CP值、適用年齡、二手轉手價、能不能傳給妹妹用全公開。",
       "coverImage": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=800&auto=format&fit=crop",
       "color": "#CD853F",
       "icon": "🎒",

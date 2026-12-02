@@ -7,16 +7,19 @@
       "price": 8500,
       "currency": "TWD",
       "rating": 4.5,
-      "pros": ["3 分鐘快速架設", "雙層門透氣防結露", "前殿空間大可放推車"],
+      "pros": ["3 分鐘快速架設", "雙層門透氣防結露", "前殿空間大可放推車+雙寶活動區"],
       "cons": ["重 6.2 kg 需車載", "強風需加拉繩"],
-      "bestFor": "家庭露營、車載露營、新手",
+      "bestFor": "全家露營、車載露營、新手、雙寶家庭",
+      "ageTags": ["雙寶共用", "1 歲+", "10 歲+"],
       "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&auto=format&fit=crop",
       "buyLinks": {
         "shopee": "https://shopee.tw/...",
         "pchome": "https://24h.pchome.com.tw/...",
         "ruten": "https://www.ruten.com.tw/..."
       },
-      "relatedVideos": ["taichung-camping"]
+      "relatedVideos": ["taichung-camping"],
+      "handMeDown": true,
+      "handMeDownNote": "帳棚無年齡限制，二寶、三寶都能用"
     },
     {
       "id": "baby-carrier",
@@ -25,15 +28,38 @@
       "price": 5200,
       "currency": "TWD",
       "rating": 4.8,
-      "pros": ["網眼透氣夏天不悶", "新生兒到 20 kg 都能背", "腰帶支撐超強護腰"],
-      "cons": ["價格偏高", "體積較大收納佔空間"],
-      "bestFor": "戶外步道、機場趕機、日常帶娃",
+      "pros": ["網眼透氣夏天不悶", "新生兒到 20 kg 都能背(約 4 歲)", "腰帶支撐超強護腰"],
+      "cons": ["價格偏高", "體積較大收納佔空間", "10 歲兒子太大無法使用"],
+      "bestFor": "1 歲妹妹佳蓁背背包、戶外步道、機場趕機、日常帶娃",
+      "ageTags": ["1 歲專用", "0-4 歲"],
       "image": "https://images.unsplash.com/photo-1519996529931-28324d5a630e?w=600&auto=format&fit=crop",
       "buyLinks": {
         "shopee": "https://shopee.tw/...",
         "momoshop": "https://www.momoshop.com.tw/..."
       },
-      "relatedVideos": ["taichung-aquarium", "taitung-trip"]
+      "relatedVideos": ["taichung-aquarium", "taitung-trip", "hiking-100"],
+      "handMeDown": true,
+      "handMeDownNote": "若未來有第三寶可傳承，承翰小時候也用過同款"
+    },
+    {
+      "id": "kids-hiking-carrier",
+      "name": "Deuter Kid Comfort Pro 兒童背包背帶",
+      "category": "背負裝備",
+      "price": 9800,
+      "currency": "TWD",
+      "rating": 4.7,
+      "pros": ["專為 3-7 歲大童設計(最重 22 kg)", "背板可調適合爸爸媽媽輪流背", "內建遮陽/雨蓬、鏡子觀察孩子", "腰帶承重系統登山不累"],
+      "cons": ["價格高", "1 歲妹妹太小無法用", "10 歲兒子接近體重上限"],
+      "bestFor": "3-7 歲大童長途登山、百岳前哨戰、爸媽輪流背",
+      "ageTags": ["3-7 歲專用", "大童登山"],
+      "image": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "shopee": "https://shopee.tw/...",
+        "rei": "https://www.rei.com/..."
+      },
+      "relatedVideos": ["hiking-100"],
+      "handMeDown": true,
+      "handMeDownNote": "妹妹佳蓁 3 歲後可接手使用，跨齡傳承率高"
     },
     {
       "id": "compact-stroller",
@@ -43,14 +69,57 @@
       "currency": "TWD",
       "rating": 4.6,
       "pros": ["單手秒折、上飛機可攜", "6.2 kg 輕鬆提", "懸吊系統顛簸不醒睡"],
-      "cons": ["輪子小不適合砂石路", "遮陽篷較淺"],
-      "bestFor": "都市旅遊、博物館、機場、捷運",
+      "cons": ["輪子小不適合砂石路", "遮陽篷較淺", "10 歲兒子太大無法使用"],
+      "bestFor": "1 歲妹妹佳蓁、都市旅遊、博物館、機場、捷運、推車友善步道",
+      "ageTags": ["1 歲專用", "0-4 歲", "推車友善景點必備"],
       "image": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=600&auto=format&fit=crop",
       "buyLinks": {
         "official": "https://www.babyzen.tw/",
         "shopee": "https://shopee.tw/..."
       },
-      "relatedVideos": ["taichung-aquarium"]
+      "relatedVideos": ["taichung-aquarium", "taitung-trip"],
+      "handMeDown": true,
+      "handMeDownNote": "承翰小時候用過 YOYO¹，妹妹現在用 YOYO² 升級版"
+    },
+    {
+      "id": "kids-bike",
+      "name": "Giant ARX 24 兒童輕量公路車",
+      "category": "移動裝備",
+      "price": 12500,
+      "currency": "TWD",
+      "rating": 4.8,
+      "pros": ["鋁合金車架僅 9.2 kg", "24 吋適合 130-150 cm (約 8-12 歲)", "前後 V 煞車好操控", "終身保固車架"],
+      "cons": ["妹妹佳蓁完全無法使用", "成長快約 2-3 年換尺寸", "需配購頭盔、手套、車燈"],
+      "bestFor": "10 歲承翰騎車練習、森林公園環湖、親子騎車日",
+      "ageTags": ["10 歲專用", "8-12 歲", "大童騎車"],
+      "image": "https://images.unsplash.com/photo-1485947448178-222e8eff8e5a?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://www.giant-bicycles.com/tw",
+        "shopee": "https://shopee.tw/..."
+      },
+      "relatedVideos": ["taitung-trip"],
+      "handMeDown": true,
+      "handMeDownNote": "妹妹長大可傳承，或二手轉手價約 6-7 成新"
+    },
+    {
+      "id": "bike-trailer",
+      "name": "Thule Chariot Cross 2 單車拖車",
+      "category": "移動裝備",
+      "price": 42000,
+      "currency": "TWD",
+      "rating": 4.8,
+      "pros": ["推車/單車/滑雪/慢跑 4 合 1", "懸吊系統極致舒適", "可坐 2 孩(妹妹+表弟/未來二寶)"],
+      "cons": ["超貴、重 15 kg", "折疊後仍佔後車廂", "10 歲兒子太大無法坐"],
+      "bestFor": "1 歲妹妹佳蓁、全家戶外生活型態、長期投資",
+      "ageTags": ["1 歲專用", "0-6 歲", "雙人座可載 2 孩"],
+      "image": "https://images.unsplash.com/photo-1485947448178-222e8eff8e5a?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://www.thule.com/tw",
+        "shopee": "https://shopee.tw/..."
+      },
+      "relatedVideos": ["taitung-trip"],
+      "handMeDown": true,
+      "handMeDownNote": "可用 6 年以上，二手保值率高"
     },
     {
       "id": "sleeping-pad",
@@ -60,14 +129,57 @@
       "currency": "TWD",
       "rating": 4.7,
       "pros": ["R 值 6.9 四季保暖", "充氣僅 30 秒", "收納像水壺大小"],
-      "cons": ["充氣聲音大怕吵醒寶寶", "價格高"],
-      "bestFor": "高海拔露營、冬季、追求輕量",
+      "cons": ["充氣聲音大怕吵醒妹妹", "價格高"],
+      "bestFor": "全家露營、高海拔露營、冬季、追求輕量",
+      "ageTags": ["雙寶共用", "1 歲+", "10 歲+", "成人通用"],
       "image": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=600&auto=format&fit=crop",
       "buyLinks": {
         "rei": "https://www.rei.com/...",
         "shopee": "https://shopee.tw/..."
       },
-      "relatedVideos": ["taichung-camping"]
+      "relatedVideos": ["taichung-camping"],
+      "handMeDown": true,
+      "handMeDownNote": "無年齡限制，終身可用"
+    },
+    {
+      "id": "kids-sleeping-bag",
+      "name": "Marmot Trestles 30 兒童睡袋",
+      "category": "睡眠系統",
+      "price": 2800,
+      "currency": "TWD",
+      "rating": 4.6,
+      "pros": ["合成纖維濕氣保暖", "雙向拉鍊可拼雙人袋", "兒童專用剪裁腳部空間大", "內建枕頭固定袋"],
+      "cons": ["壓縮體積較大", "溫標 0°C 適合春夏秋"],
+      "bestFor": "10 歲承翰露營睡袋、可拼成雙人袋給妹妹用",
+      "ageTags": ["10 歲專用", "6-14 歲", "可拼給妹妹用"],
+      "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://marmot.com/",
+        "shopee": "https://shopee.tw/..."
+      },
+      "relatedVideos": ["taichung-camping"],
+      "handMeDown": true,
+      "handMeDownNote": "妹妹長大可直接用，或現在拼雙人袋陪睡"
+    },
+    {
+      "id": "baby-sleeping-bag",
+      "name": "Ergobaby 睡袋式襁褓 2.5 TOG",
+      "category": "睡眠系統",
+      "price": 1600,
+      "currency": "TWD",
+      "rating": 4.8,
+      "pros": ["雙向拉鍊換尿布超方便", "腳部可張開髖關節發育友善", "2.5 TOG 適合 16-20°C 露營夜晚", "機洗可烘乾"],
+      "cons": ["尺寸僅適合 0-18 個月", "承翰完全無法使用"],
+      "bestFor": "1 歲妹妹佳蓁露營睡覺、防止踢被子",
+      "ageTags": ["1 歲專用", "0-18 個月"],
+      "image": "https://images.unsplash.com/photo-1515377905854-0e4b8a6f4b40?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://ergobaby.com/",
+        "momoshop": "https://www.momoshop.com.tw/..."
+      },
+      "relatedVideos": ["taichung-camping"],
+      "handMeDown": false,
+      "handMeDownNote": "尺寸限制無法傳給哥哥，但可留給未來寶寶"
     },
     {
       "id": "portable-power",
@@ -78,13 +190,16 @@
       "rating": 4.5,
       "pros": ["512 Wh 可充手機 40 次", "60 分鐘充滿 80%", "靜音風扇不吵睡眠"],
       "cons": ["無法帶上飛機", "大功率電器帶不動"],
-      "bestFor": "車載露營、攝影器材充電、醫療設備備援",
+      "bestFor": "車載露營、攝影器材充電、醫療設備備援、妹妹奶瓶保溫器",
+      "ageTags": ["雙寶共用", "全家必備"],
       "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff80e?w=600&auto=format&fit=crop",
       "buyLinks": {
         "official": "https://ecoflow.com/tw/",
         "shopee": "https://shopee.tw/..."
       },
-      "relatedVideos": ["taichung-camping"]
+      "relatedVideos": ["taichung-camping", "hiking-100"],
+      "handMeDown": true,
+      "handMeDownNote": "無年齡限制，家庭必備長期資產"
     },
     {
       "id": "car-seat",
@@ -93,32 +208,38 @@
       "price": 18500,
       "currency": "TWD",
       "rating": 4.9,
-      "pros": ["360° 旋轉上下車超輕鬆", "i-Size 認證、側碰保護", "一手調整傾斜角度"],
-      "cons": ["重 14.5 kg 固定車上不拆", "價格最高級"],
-      "bestFor": "自駕旅遊、長途、新生兒到 4 歲",
+      "pros": ["360° 旋轉上下車超輕鬆", "i-Size 認證、側碰保護", "一手調整傾斜角度", "適用 0-105 cm (約 0-4 歲)"],
+      "cons": ["重 14.5 kg 固定車上不拆", "價格最高級", "10 歲兒子需換增高墊"],
+      "bestFor": "1 歲妹妹佳蓁、自駕旅遊、長途、新生兒到 4 歲",
+      "ageTags": ["1 歲專用", "0-4 歲"],
       "image": "https://images.unsplash.com/photo-1544829085-c376c57aa2fe?w=600&auto=format&fit=crop",
       "buyLinks": {
         "official": "https://www.cybex-online.com/tw/",
         "momoshop": "https://www.momoshop.com.tw/..."
       },
-      "relatedVideos": ["taitung-trip"]
+      "relatedVideos": ["taitung-trip"],
+      "handMeDown": true,
+      "handMeDownNote": "承翰小時候用過同系列，妹妹現在用升級版"
     },
     {
-      "id": "bike-trailer",
-      "name": "Thule Chariot Cross 2 單車拖車",
-      "category": "移動裝備",
-      "price": 42000,
+      "id": "booster-seat",
+      "name": "MiFold Grab-and-Go 攜帶型增高墊",
+      "category": "交通安全",
+      "price": 1800,
       "currency": "TWD",
-      "rating": 4.8,
-      "pros": ["推車/單車/滑雪/慢跑 4 合 1", "懸吊系統極致舒適", "可坐 2 孩"],
-      "cons": ["超貴、重 15 kg", "折疊後仍佔後車廂"],
-      "bestFor": "全家戶外生活型態、長期投資",
-      "image": "https://images.unsplash.com/photo-1485947448178-222e8eff8e5a?w=600&auto=format&fit=crop",
+      "rating": 4.5,
+      "pros": ["摺疊後只有平板大小、極輕薄", "適合 4-12 歲 (15-36 kg)", "租車、搭計程車、外婆車隨身帶", "通過 ECE R44/04 認證"],
+      "cons": ["無側翼側碰保護", "長途不如固定式舒適"],
+      "bestFor": "10 歲承翰租車旅遊、搭車不固定車輛",
+      "ageTags": ["10 歲專用", "4-12 歲", "增高墊"],
+      "image": "https://images.unsplash.com/photo-1544829085-c376c57aa2fe?w=600&auto=format&fit=crop",
       "buyLinks": {
-        "official": "https://www.thule.com/tw",
+        "official": "https://mifold.com/",
         "shopee": "https://shopee.tw/..."
       },
-      "relatedVideos": ["taitung-trip"]
+      "relatedVideos": ["taitung-trip"],
+      "handMeDown": true,
+      "handMeDownNote": "妹妹 4 歲後可接手使用"
     },
     {
       "id": "waterproof-shoes",
@@ -130,12 +251,35 @@
       "pros": ["Gore-Tex 透氣防水", "鞋頭護趾防撞", "黏性橡膠抓地力強"],
       "cons": ["偏窄腳型需試穿", "軟底走水泥地累腳"],
       "bestFor": "濕地、溪流、泥路、輕量登山",
+      "ageTags": ["雙寶各買一雙", "10 歲成人尺碼", "1 歲幼兒尺碼"],
       "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&auto=format&fit=crop",
       "buyLinks": {
         "official": "https://www.salewa.com/tw/",
         "shopee": "https://shopee.tw/..."
       },
-      "relatedVideos": ["taichung-aquarium"]
+      "relatedVideos": ["taichung-aquarium", "hiking-100"],
+      "handMeDown": false,
+      "handMeDownNote": "腳型個人差異大、成長快，建議各自購買"
+    },
+    {
+      "id": "kids-hiking-boots",
+      "name": "La Sportiva TX4 Mid GTX Junior 登山鞋",
+      "category": "鞋履",
+      "price": 4200,
+      "currency": "TWD",
+      "rating": 4.7,
+      "pros": ["專為兒童腳型設計", "Gore-Tex 防水透氣", "Vibram 大底抓地力優", "中幫護踝"],
+      "cons": ["成長快約 1 季換尺", "價格不便宜"],
+      "bestFor": "10 歲承翰百岳前哨戰、溪流、岩石路",
+      "ageTags": ["10 歲專用", "8-14 歲", "大童登山"],
+      "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://www.lasportiva.com/",
+        "shopee": "https://shopee.tw/..."
+      },
+      "relatedVideos": ["hiking-100"],
+      "handMeDown": false,
+      "handMeDownNote": "腳型個人差異大，不建議傳承"
     },
     {
       "id": "baby-monitor",
@@ -146,13 +290,56 @@
       "rating": 4.7,
       "pros": ["睡眠分析報告超詳細", "背景音樂/白噪音內建", "手機隨時看、雙向對講"],
       "cons": ["需 Wi-Fi、露營區訊號弱會斷", "訂閱制解鎖完整功能"],
-      "bestFor": "居家、有 Wi-Fi 的露營區、焦慮型爸媽",
+      "bestFor": "1 歲妹妹佳蓁露營睡眠監看、居家育兒",
+      "ageTags": ["1 歲專用", "0-3 歲"],
       "image": "https://images.unsplash.com/photo-1515377905854-0e4b8a6f4b40?w=600&auto=format&fit=crop",
       "buyLinks": {
         "official": "https://nanit.com/",
         "momoshop": "https://www.momoshop.com.tw/..."
       },
-      "relatedVideos": ["taichung-camping"]
+      "relatedVideos": ["taichung-camping"],
+      "handMeDown": true,
+      "handMeDownNote": "承翰小時候用過舊款，妹妹用 Pro 升級版"
+    },
+    {
+      "id": "kids-headlamp",
+      "name": "Petzl Tikka Core 兒童頭燈",
+      "category": "照明裝備",
+      "price": 1350,
+      "currency": "TWD",
+      "rating": 4.8,
+      "pros": ["充電式免換電池", "紅光模式不刺眼、不驚嚇妹妹", "頭帶可調適合兒童頭圍", "450 流明足夠露營/登山"],
+      "cons": ["充電口蓋容易遺失"],
+      "bestFor": "10 歲承翰登山/露營、夜間如廁、閱讀",
+      "ageTags": ["10 歲專用", "6 歲+", "大童頭燈"],
+      "image": "https://images.unsplash.com/photo-1507582020474-9a35b7d455d9?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://www.petzl.com/tw/",
+        "shopee": "https://shopee.tw/..."
+      },
+      "relatedVideos": ["taichung-camping", "hiking-100"],
+      "handMeDown": true,
+      "handMeDownNote": "妹妹長大可用，成人也能用"
+    },
+    {
+      "id": "baby-headlamp",
+      "name": "Petzl Zipka 迷你頭燈(給爸媽背妹妹用)",
+      "category": "照明裝備",
+      "price": 1100,
+      "currency": "TWD",
+      "rating": 4.6,
+      "pros": ["收納線設計超輕量", "紅光模式適合背嬰兒夜間行走", "單手可調鬆緊", "AAA 電池好買"],
+      "cons": ["亮度較低 200 流明"],
+      "bestFor": "爸媽輪流背 1 歲妹妹佳蓁夜間如廁、露營區移動",
+      "ageTags": ["爸媽專用", "背嬰兒必備"],
+      "image": "https://images.unsplash.com/photo-1507582020474-9a35b7d455d9?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://www.petzl.com/tw/",
+        "shopee": "https://shopee.tw/..."
+      },
+      "relatedVideos": ["hiking-100"],
+      "handMeDown": true,
+      "handMeDownNote": "家庭長期通用裝備"
     },
     {
       "id": "sun-hat",
@@ -164,12 +351,95 @@
       "pros": ["UPF 50+、浮水不沉", "可調鬆緊不怕風吹走", "透氣網眼不悶汗"],
       "cons": ["帽緣大收納佔空間", "顏色較少"],
       "bestFor": "海邊、高海拔、長時間戶外",
+      "ageTags": ["雙寶各買一頂", "10 歲成人尺寸", "1 歲幼兒尺寸"],
       "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=600&auto=format&fit=crop",
       "buyLinks": {
         "official": "https://www.sundayafternoons.com/",
         "shopee": "https://shopee.tw/..."
       },
-      "relatedVideos": ["taitung-trip"]
+      "relatedVideos": ["taitung-trip", "taichung-aquarium", "hiking-100"],
+      "handMeDown": false,
+      "handMeDownNote": "頭圍差異大、髒污快，建議各自購買"
+    },
+    {
+      "id": "kids-backpack",
+      "name": "Deuter Schmusebär 10L 兒童背包",
+      "category": "背負裝備",
+      "price": 1200,
+      "currency": "TWD",
+      "rating": 4.7,
+      "pros": ["10L 容量適合 10 歲兒童一日遊", "胸扣防止肩帶滑落", "內建姓名牌、鑰匙掛鉤", "反光條夜間可見"],
+      "cons": ["無水袋仓"],
+      "bestFor": "10 歲承翰登山、露營、遠足背零食水瓶",
+      "ageTags": ["10 歲專用", "6-12 歲"],
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://www.deuter.com/tw/",
+        "shopee": "https://shopee.tw/..."
+      },
+      "relatedVideos": ["hiking-100", "taichung-aquarium"],
+      "handMeDown": true,
+      "handMeDownNote": "妹妹長大可用，或買更小的 6L 版"
+    },
+    {
+      "id": "trekking-poles",
+      "name": "Black Diamond Distance Z 碳纖三摺登山杖",
+      "category": "登山裝備",
+      "price": 5200,
+      "currency": "TWD",
+      "rating": 4.8,
+      "pros": ["碳纖維輕量 280g/支", "三摺收納 33cm 進背包", "FlickLock 快速調節", "軟木握把吸汗舒適"],
+      "cons": ["碳纖怕側向撞擊斷裂", "價格較高"],
+      "bestFor": "10 歲承翰登山下山護膝、爸媽背妹妹時雙手扶杖平衡",
+      "ageTags": ["10 歲專用", "成人通用", "爸媽共用"],
+      "image": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://www.blackdiamondequipment.com/",
+        "shopee": "https://shopee.tw/..."
+      },
+      "relatedVideos": ["hiking-100"],
+      "handMeDown": true,
+      "handMeDownNote": "可調長度，全家輪流用"
+    },
+    {
+      "id": "insulated-jacket",
+      "name": "Patagonia Nano Puff 兒童保暖外套",
+      "category": "服裝",
+      "price": 4800,
+      "currency": "TWD",
+      "rating": 4.9,
+      "pros": ["PrimaLoft 金絲絨保暖輕量", "防風抗撥水面料", "可壓縮進口袋自收納", "公平貿易認證縫製"],
+      "cons": ["不耐磨、避免刮到粗糙岩石"],
+      "bestFor": "10 歲承翰高山保暖、露營早晚穿著",
+      "ageTags": ["10 歲專用", "8-14 歲"],
+      "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://www.patagonia.com/tw/",
+        "shopee": "https://shopee.tw/..."
+      },
+      "relatedVideos": ["hiking-100"],
+      "handMeDown": true,
+      "handMeDownNote": "妹妹長大可穿，經典款式不易過時"
+    },
+    {
+      "id": "baby-insulated-suit",
+      "name": "Columbia 雪礦工 嬰兒連身防寒衣",
+      "category": "服裝",
+      "price": 2500,
+      "currency": "TWD",
+      "rating": 4.8,
+      "pros": ["Omni-Heat 熱反射保暖", "連帽+連腳全包裹", "雙向拉鍊換尿布方便", "手腳可摺蓋防凍"],
+      "cons": ["穿脫稍麻煩", "活動受限"],
+      "bestFor": "1 歲妹妹佳蓁高山/露營夜間保暖、背背包時穿",
+      "ageTags": ["1 歲專用", "0-24 個月"],
+      "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&auto=format&fit=crop",
+      "buyLinks": {
+        "official": "https://www.columbia.com/tw/",
+        "shopee": "https://shopee.tw/..."
+      },
+      "relatedVideos": ["hiking-100"],
+      "handMeDown": false,
+      "handMeDownNote": "尺寸限制無法傳給哥哥"
     }
   ]
 }
