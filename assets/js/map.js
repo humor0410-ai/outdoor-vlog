@@ -54,7 +54,7 @@ const MapModule = {
     // Add attribution
     this.map.addControl(L.control.attribution({
       position: 'bottomleft',
-      prefix: '<a href="https://outdoor-toa.com" target="_blank">OutDoor 承翰爸</a>'
+      prefix: '<a href="https://outdoor-toa.com" target="_blank">OutDoor(Toa)蓁楠不流翰</a>'
     }));
   },
   
