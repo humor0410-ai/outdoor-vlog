@@ -8,9 +8,9 @@
       "color": "#8FBC8F",
       "icon": "🏕️",
       "publishDay": "週三",
-      "videoCount": 8,
-      "totalViews": 1200,
-      "playlistUrl": "https://youtube.com/playlist?list=PLAYLIST_ID_CAMPING"
+      "videoCount": 1,
+      "totalViews": 15,
+      "playlistUrl": "https://www.youtube.com/playlist?list=PL_CAMPING_DIARY_ID"
     },
     {
       "id": "weekend-trips",
@@ -20,9 +20,9 @@
       "color": "#5F9EA0",
       "icon": "🗺️",
       "publishDay": "週六",
-      "videoCount": 12,
-      "totalViews": 2800,
-      "playlistUrl": "https://youtube.com/playlist?list=PLAYLIST_ID_TRIPS"
+      "videoCount": 3,
+      "totalViews": 107,
+      "playlistUrl": "https://www.youtube.com/playlist?list=PL_WEEKEND_TRIPS_ID"
     },
     {
       "id": "gear-review",
@@ -32,9 +32,9 @@
       "color": "#CD853F",
       "icon": "🎒",
       "publishDay": "月一",
-      "videoCount": 5,
-      "totalViews": 900,
-      "playlistUrl": "https://youtube.com/playlist?list=PLAYLIST_ID_GEAR"
+      "videoCount": 0,
+      "totalViews": 0,
+      "playlistUrl": "https://www.youtube.com/playlist?list=PL_GEAR_REVIEW_ID"
     }
   ]
 }

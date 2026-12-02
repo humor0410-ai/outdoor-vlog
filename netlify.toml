@@ -1,0 +1,60 @@
+# netlify.toml
+# Netlify 部署設定 - 修正 SPA 路由、快取、安全標頭
+
+[build]
+  publish = "."
+
+[[redirects]]
+  # SPA 路由：將 /series、/gear、/video/* 導向對應 HTML
+  from = "/series"
+  to = "/series.html"
+  status = 200
+
+[[redirects]]
+  from = "/gear"
+  to = "/gear.html"
+  status = 200
+
+[[redirects]]
+  from = "/video/*"
+  to = "/video.html/:splat"
+  status = 200
+
+[[redirects]]
+  # 舊連結相容
+  from = "/index.html"
+  to = "/"
+  status = 301
+
+[[headers]]
+  # 安全標頭
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  # 靜態資源長期快取 (1 年)
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  # HTML 不快取，確保最新部署生效
+  for = "*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  # 資料檔案短期快取
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300, must-revalidate"
+
+[[headers]]
+  # 圖片快取
+  for = "/assets/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
