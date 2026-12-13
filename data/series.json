@@ -25,6 +25,18 @@
       "playlistUrl": "https://youtube.com/playlist?list=PLai0fFCOpq_k"
     },
     {
+      "id": "travel",
+      "title": "旅遊篇",
+      "description": "全台親子旅遊深度體驗：離島環島、秘境探險、溫泉療癒、原住民文化、美食巡禮。雙寶不同齡層玩法全攻略：10 歲哥哥挑戰深度探索、1 歲妹妹推車友善路線。完整記錄：行程規劃、住宿推薦、租車攻略、美食避雷、預算試算、避開人潮時段。",
+      "coverImage": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&auto=format&fit=crop",
+      "color": "#E67E22",
+      "icon": "✈️",
+      "publishDay": "週日",
+      "videoCount": 0,
+      "totalViews": 0,
+      "playlistUrl": "https://youtube.com/playlist?list=PL_TRAVEL_ID"
+    },
+    {
       "id": "car-camping",
       "title": "家庭旅遊車泊露營",
       "description": "車宿、車泊、輕露營實測：從選車、改裝、睡眠系統、廚具收納、電力方案、衛浴解決，到實際路線規劃、景點停車、避雷心得。適合想嘗試車泊但不知從何下手的雙寶家庭。",
