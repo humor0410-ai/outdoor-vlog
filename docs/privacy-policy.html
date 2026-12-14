@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策 | Toa Family Promo</title>
+<style>
+body{font-family:-apple-system,"Noto Sans TC","PingFang TC",sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;line-height:1.75;color:#222}
+h1{font-size:26px}h2{font-size:19px;margin-top:32px}
+.meta{color:#666;font-size:14px}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+td,th{border:1px solid #ddd;padding:8px 10px;text-align:left;font-size:15px;vertical-align:top}
+th{background:#f6f6f6}
+</style>
+</head>
+<body>
+<h1>隱私權政策（Privacy Policy）</h1>
+<p class="meta">應用程式名稱：<b>Toa Family Promo</b><br>
+最後更新：2026-12-14<br>
+營運者：Humor Zhuang（OutDoor(Toa)蓁楠不流翰 頻道營運者）<br>
+聯絡信箱：humor0410@gmail.com</p>
+
+<h2>1. 這個 App 是做什麼的</h2>
+<p>Toa Family Promo 是一個「單人自用」的內容發布輔助工具。它連接創作者<strong>自己的</strong> TikTok 帳號，
+把創作者<strong>自己 YouTube 頻道上的影片</strong>轉成短影音格式，並在創作者本人已授權的前提下，
+發布到創作者本人的 TikTok 個人檔案。App 不會代發布他人內容、不會蒐集或轉發其他使用者的內容。</p>
+
+<h2>2. 收集哪些資料</h2>
+<p>當創作者本人透過 OAuth 授權本 App 時，TikTok 會提供下列資料，全部保存在本機的憑證檔（<code>secrets.json</code>，權限 600）中，不會上傳到第三方伺服器：</p>
+<table>
+<tr><th>項目</th><th>用途</th><th>保存位置</th></tr>
+<tr><td>Access Token</td><td>代表創作者呼叫 Content Posting API</td><td>本機 secrets.json（chmod 600）</td></tr>
+<tr><td>Open ID</td><td>辨識被授權的 TikTok 帳號</td><td>本機 secrets.json</td></tr>
+<tr><td>Display Name / Avatar URL</td><td>發布前顯示創作者身分（回查用）</td><td>本機 secrets.json</td></tr>
+<tr><td>Client Key / Client Secret</td><td>OAuth 應用程式憑證</td><td>本機 secrets.json（chmod 600）</td></tr>
+</table>
+<p>本 App <strong>不收集</strong>個資名單、通訊錄、位置資訊、Cookie 以外的裝置識別碼，也不蒐集使用者的瀏覽行為。</p>
+
+<h2>3. 資料的使用方式</h2>
+<ul>
+<li>Access Token 僅用於呼叫 TikTok Content Posting API 發布創作者本人提供的影片。</li>
+<li>發布的內容主動、標題、說明文字皆由創作者本人提供或由創作者本人頻道既有內容轉換而來。</li>
+<li>不會將資料出售、租用或分享給廣告商或資料仲介。</li>
+<li>不會使用蒐集到的資料進行機器學習或使用者側分析。</li>
+</ul>
+
+<h2>4. 資料保存與刪除</h2>
+<p>憑證保存在執行環境的本機檔案中。若要完全撤回授權：</p>
+<ol>
+<li>至 TikTok 帳號「設定與隱私 → 應用程式」解除本 App 授權；</li>
+<li>刪除本機 <code>secrets.json</code> 中的 TikTok 區段（Access Token、Open ID、Client Secret）。</li>
+</ol>
+<p>解除授權後，本 App 即無法再代表該帳號發布任何內容。</p>
+
+<h2>5. 分享對象</h2>
+<p>本 App 唯一的資料接收方是 TikTok 平台本身（發布內容時的必要傳輸）。除此之外沒有任何第三方。</p>
+
+<h2>6. 兒童隱私</h2>
+<p>本 App 不主動蒐集 13 歲以下兒童的個人資料。若發布內容中含有兒童畫面，該內容由創作者本人提供，
+並由創作者本人自行負責依當地法令取得必要同意。</p>
+
+<h2>7. 內容審核與移除</h2>
+<p>若收到第三方對於發布內容的移除要求或檢舉，將立即停止相關發布作業並檢視紀錄。</p>
+
+<h2>8. 政策變更</h2>
+<p>本政策如有變更，將更新本頁「最後更新」日期。</p>
+
+<h2>9. 聯絡方式</h2>
+<p>有任何問題，請寄信至 <a href="mailto:humor0410@gmail.com">humor0410@gmail.com</a>，將於 7 個工作天內回覆。</p>
+
+<hr>
+<p class="meta">本政策依 TikTok for Developers 的 Content Posting API 審核要求撰寫。</p>
+</body>
+</html>
