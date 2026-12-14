@@ -58,3 +58,15 @@
   for = "/assets/images/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+# 🔐 TikTok URL 驗證（URL prefix 驗證：驗證檔要放在 prefix 根目錄）
+#   官方檔名規則：tiktok<token>[.txt]，內容 = tiktok-developers-site-verification=<token>（無結尾換行）
+#   ⚠️ prefix 帶 .html 時（如 /terms.html/）→ Git 不能同時存在「檔案 terms.html」與「目錄 terms.html/」
+#   → 用 status 200 rewrite 轉到 /tiktok-verify/ 底下的實體檔
+[[redirects]]
+  from = "/terms.html/:file"
+  to = "/tiktok-verify/:file"
+  status = 200
+[[redirects]]
+  from = "/privacy-policy.html/:file"
+  to = "/tiktok-verify/:file"
+  status = 200
