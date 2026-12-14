@@ -70,9 +70,3 @@
   from = "/privacy-policy.html/:file"
   to = "/tiktok-verify/:file"
   status = 200
-
-# 🔐 TikTok redirect URI 的 URL 驗證（若後台要求驗 redirect URI 本身，抓檔路徑會是 /tiktok-callback/<file>）
-[[redirects]]
-  from = "/tiktok-callback/:file"
-  to = "/tiktok-verify/:file"
-  status = 200
