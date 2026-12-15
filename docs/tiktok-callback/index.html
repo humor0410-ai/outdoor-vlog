@@ -1,17 +1,20 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <title>TikTok OAuth callback</title>
-<meta http-equiv="refresh" content="0; url=https://collectible-tribes-capitol-dramatically.trycloudflare.com/callback">
 <script>
-  // 保留 query string（?code=...&state=...）轉到隧道
-  var t = https://collectible-tribes-capitol-dramatically.trycloudflare.com/callback;
+  // 把 ?code=...&state=... 原封不動帶到隧道（本機 callback server）
+  var t = "https://metallic-boys-livestock-ozone.trycloudflare.com/callback";
   location.replace(t + (window.location.search || ""));
 </script>
+<noscript>
+  <p>Redirecting to TikTok OAuth callback...</p>
+  <p><a href="https://metallic-boys-livestock-ozone.trycloudflare.com/callback">click here</a> (JavaScript required to keep the authorization code)</p>
+</noscript>
 </head>
 <body>
 <p>Redirecting to TikTok OAuth callback...</p>
-<p>If nothing happens, <a href="https://collectible-tribes-capitol-dramatically.trycloudflare.com/callback">click here</a>.</p>
+<p>If nothing happens, enable JavaScript and <a href="https://metallic-boys-livestock-ozone.trycloudflare.com/callback">click here</a>.</p>
 </body>
 </html>
